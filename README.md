@@ -1,126 +1,136 @@
-Hi, I'm Clarence
+# Hi, I'm Clarence Tan
 
 I'm a Software Technology & Cybersecurity student at Macquarie University in Sydney, Australia.
 
-I'm interested in software engineering, full-stack development, cloud computing, DevOps and platform engineering, and I enjoy building practical software while learning how applications and infrastructure work underneath the surface.
+I'm interested in software engineering, full-stack development, cloud computing, DevOps, and platform engineering. I enjoy building practical projects, understanding how systems work, and improving the way I design, test, and maintain software.
 
-Tech Stack
-Languages
-Java
-JavaScript
-Python
-SQL
-HTML / CSS
-Web Development
-React
-Next.js
-Tailwind CSS
-Cloud & Infrastructure
-AWS
-Amazon EC2
-Amazon S3
-AWS IAM
-Amazon VPC
-Public and private subnet design
-Security Groups and Network ACLs
-AWS CloudFormation
-Linux
-Development
-Git & GitHub
-Object-Oriented Programming
-Relational Databases
-Software Testing
-JUnit
-Debugging
-Data Structures
-File I/O
-AWS Experience
+Most of my current development experience is with Java, JavaScript, React, SQL, and object-oriented programming. I'm also building my knowledge of C#/.NET, cloud platforms, and modern development practices.
 
-Through university coursework and hands-on AWS Academy labs, I have worked with core AWS cloud and networking concepts including:
+## Technical Skills
 
-Configuring IAM users, groups, roles and policies
-Working with EC2 compute instances
-Using S3 for cloud storage
-Designing VPC networks
-Configuring public and private subnets
-Understanding Internet Gateway and NAT Gateway routing
-Working with Security Groups and Network ACLs
-Exploring Infrastructure as Code using AWS CloudFormation
-Applying AWS shared-responsibility and cloud security principles
+### Languages
 
-I'm continuing to develop my cloud knowledge alongside software engineering, DevOps and platform engineering.
+- Java
+- JavaScript
+- Python
+- SQL
+- HTML
+- CSS
 
-Featured Projects
-🧗 ClimbCoach
+### Web Development
 
-A Java application that generates personalised bouldering training sessions based on a climber's goals, weaknesses, available training time, fatigue and injury considerations.
+- React
+- Next.js
+- Tailwind CSS
 
-Highlights
+### Software Engineering
 
-Object-oriented Java architecture
-Rule-based training session generation
-Recursive linked data structure for exercises
-Profile and session persistence using file I/O
-Input validation and error handling
-Automated testing with JUnit
-Cross-platform test scripts
+- Object-oriented programming
+- Data structures
+- Relational databases
+- Software testing and debugging
+- JUnit
+- File I/O
+- Git and GitHub
 
-Testing: 15 automated JUnit tests passing
+### Cloud and Infrastructure
 
-Tech: Java JUnit OOP File I/O Data Structures
+Through university coursework and AWS Academy labs, I have gained hands-on experience with:
 
-⚔️ Elden Word
+- AWS Identity and Access Management (IAM)
+- Amazon EC2
+- Amazon S3
+- Amazon VPC
+- Public and private subnet design
+- Route tables and internet connectivity
+- Security Groups and Network ACLs
+- Internet Gateways and NAT Gateways
+- AWS CloudFormation
+- Cloud security and the AWS shared responsibility model
 
-A console-based turn-based RPG inspired by Elden Ring, developed in Java.
+I also use Linux regularly and am interested in developing a deeper understanding of cloud infrastructure, automation, observability, and platform engineering.
 
-Players choose from multiple character classes and battle bosses using attacks, defensive actions and class-specific special abilities.
+## Projects
 
-Highlights
+### ClimbCoach
 
-Four playable character classes
-Turn-based combat engine
-Character-specific special abilities
-Randomised attacks and critical hits
-Recursive multi-hit combo system
-Recursive linked action tracking
-Inventory and loot system
-Boss progression
-Run-summary persistence
-Automated JUnit tests
+ClimbCoach is a Java application that generates personalised bouldering training sessions based on a climber's goals, weaknesses, available training time, fatigue, and injury considerations.
 
-Tech: Java JUnit 5 OOP Recursion Data Structures File I/O
+I built the project with an emphasis on separating responsibilities between different parts of the application and keeping the training logic maintainable.
 
-🎸 Export Ultimate Guitar Favourites
+Some of the areas I worked with include:
 
-A JavaScript utility for exporting saved Ultimate Guitar tabs and chords into a structured JSON library for use with Freetar.
+- Object-oriented application design
+- Rule-based training plan generation
+- Recursive data structures
+- Profile and session persistence
+- Input validation and error handling
+- Automated testing with JUnit
+- File-based data management
 
-This project was created to solve a practical problem around preserving and managing an existing music library.
+The project currently includes 15 passing automated tests.
 
-Tech: JavaScript JSON Tampermonkey Browser Scripting
+**Technologies:** Java, JUnit, OOP, File I/O, Data Structures
 
-Currently Learning
+---
 
-I'm currently expanding my skills in:
+### Elden Word
 
-C# and .NET
-Angular
-Microsoft Azure
-AWS
-CI/CD
-Docker
-Cloud engineering
-DevOps
-Platform engineering
-Observability
-What I'm Looking For
+Elden Word is a console-based turn-based RPG written in Java.
 
-I'm looking for opportunities to gain professional software engineering experience and work with experienced developers on real-world applications.
+The project explores object-oriented design through a combat system involving multiple character classes, enemies, abilities, inventory management, and boss progression.
 
-I'm particularly interested in environments where I can continue developing my skills across:
+Some of the features include:
 
-Software Engineering · Full Stack Development · Cloud · DevOps · Platform Engineering
+- Multiple playable character classes
+- Turn-based combat
+- Character-specific abilities
+- Randomised attacks and critical hits
+- Multi-hit combat mechanics
+- Recursive action structures
+- Inventory and loot management
+- Boss progression
+- Run-summary persistence
+- JUnit testing
 
-Connect
+Working on Elden Word gave me experience dealing with interactions between multiple classes and systems rather than developing features in isolation.
 
-LinkedIn: Clarence Tan
-GitHub: @tanouvelle
+**Technologies:** Java, JUnit 5, OOP, Recursion, Data Structures, File I/O
+
+---
+
+### Export Ultimate Guitar Favourites
+
+A JavaScript utility I created to export saved Ultimate Guitar tabs and chords into structured JSON for use with Freetar.
+
+I built it to solve a practical problem I had with preserving and organising an existing music library. It was also a useful opportunity to work with browser scripting, page data, and JSON processing.
+
+**Technologies:** JavaScript, JSON, Tampermonkey, Browser Scripting
+
+## What I'm Learning
+
+I'm currently developing my knowledge in areas including:
+
+- C# and .NET
+- Angular
+- Microsoft Azure
+- AWS
+- Docker
+- CI/CD
+- Cloud infrastructure
+- DevOps
+- Platform engineering
+- Observability
+
+I'm particularly interested in understanding the full lifecycle of software, from writing and testing an application through to deploying, operating, and monitoring it.
+
+## What I'm Looking For
+
+I'm currently looking for opportunities to gain professional software engineering experience and contribute to real-world projects.
+
+I'm especially interested in roles where I can work with experienced developers, improve my engineering practices, and continue building skills across software development, cloud technologies, DevOps, and platform engineering.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/clarence-tan-it/)
+- [GitHub](https://github.com/tanouvelle)
